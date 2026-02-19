@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "126858037080",
+    "firebase_url": "https://fir-example-d3fdf-default-rtdb.europe-west1.firebasedatabase.app",
+    "project_id": "fir-example-d3fdf",
+    "storage_bucket": "fir-example-d3fdf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:126858037080:android:5e30790da06f09b5ea872d",
+        "android_client_info": {
+          "package_name": "com.example.supabase1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDdZHM84IFAy3wzIVenx6SOMgBsO-5gh20"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:126858037080:android:877368eac54fe92bea872d",
+        "android_client_info": {
+          "package_name": "com.justmaxiz.figmaproject"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDdZHM84IFAy3wzIVenx6SOMgBsO-5gh20"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

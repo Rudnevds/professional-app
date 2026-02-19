@@ -1,0 +1,13 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.FigmaProject" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your dark theme here. -->
+        <item name="android:statusBarColor">#410FA3</item>
+        <item name="android:textColor">#FFFFFF</item>
+    </style>
+
+    <style name="Theme.FigmaProject" parent="Base.Theme.FigmaProject" />
+    <style name="Theme.EditText" parent="Base.Theme.FigmaProject">
+        <item name="android:textColor">#d4d4d4</item>
+    </style>
+</resources>

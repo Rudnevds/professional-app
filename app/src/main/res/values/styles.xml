@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="TextAppearance.AppCompat.TextViews">
+        <item name="android:fontFamily">@font/fredoka</item>
+
+    </style>
+
+    <style name="Theme.EditText.EditText">
+        <item name="android:paddingHorizontal">20dp</item>
+        <item name="android:paddingVertical">16dp</item>
+        <item name="android:background">@drawable/rounded_edittext</item>
+        <item name="android:fontFamily">@font/fredoka</item>
+        <item name="android:textSize">15sp</item>
+    </style>
+    <style name="Theme.EditTextTop" parent="Base.Theme.FigmaProject">
+        <item name="android:textSize">15sp</item>
+    </style>
+    <style name="Base.Theme.FigmaProject.Header1">
+        <item name="android:textAlignment">center</item>
+        <item name="android:fontFamily">@font/fredoka_medium</item>
+        <item name="android:textSize">22sp</item>
+    </style>
+    <style name="Circular">
+        <item name="cornerSize">50%</item>
+    </style>
+
+
+</resources>

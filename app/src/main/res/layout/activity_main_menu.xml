@@ -1,0 +1,387 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainMenuActivity">
+
+    <LinearLayout
+        android:id="@+id/linearLayout"
+        android:layout_width="match_parent"
+        android:layout_height="175dp"
+        android:background="#410FA3"
+        android:orientation="vertical"
+        android:paddingHorizontal="24dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+
+
+        <com.google.android.material.imageview.ShapeableImageView
+            android:id="@+id/imageView"
+            android:layout_width="54dp"
+            android:layout_height="54dp"
+            android:layout_marginTop="50dp"
+            app:shapeAppearanceOverlay="@style/Circular"
+             />
+
+        <TextView
+            android:id="@+id/tvhello"
+            style="@style/Base.Theme.FigmaProject.Header1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:text="Hello, Emil"
+            android:textAlignment="viewStart"
+            android:textColor="#FFFFFF" />
+
+        <TextView
+            android:id="@+id/tvareready"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/fredoka_medium"
+            android:text="Are you ready for learning today?"
+            android:textColor="#B6B6B6"
+            android:textSize="17sp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="700dp"
+        android:orientation="vertical"
+        android:paddingHorizontal="24dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/linearLayout">
+
+        <TextView
+            android:id="@+id/tvtop"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="11dp"
+            android:text="Top users"
+            android:fontFamily="@font/fredoka_medium"
+            android:textSize="20sp"
+            />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:layout_marginTop="5dp"
+            android:orientation="horizontal"
+            android:background="@drawable/main_linear_bg">
+
+            <TextView
+                android:id="@+id/tvtopavatar1"
+                android:layout_width="36dp"
+                android:layout_height="match_parent"
+                android:gravity="center_vertical"
+                android:layout_marginStart="17dp"
+                android:layout_marginTop="9dp"
+                android:text="👨🏻‍🎨"
+                android:fontFamily="@font/fredoka_medium"
+                android:textSize="36sp"/>
+
+            <TextView
+                android:id="@+id/tvtopname1"
+                android:layout_marginStart="24dp"
+                android:layout_width="173dp"
+                android:layout_height="match_parent"
+                android:gravity="center_vertical"
+                android:text="Vincent van Gogh"
+                android:fontFamily="@font/fredoka_medium"
+                android:textSize="17sp"/>
+
+            <TextView
+                android:id="@+id/tvtoppoints1"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:gravity="center_vertical"
+                android:layout_marginStart="20dp"
+                android:text="12 points"
+                android:fontFamily="@font/fredoka_medium"
+                android:textSize="17sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:layout_marginTop="10dp"
+            android:orientation="horizontal"
+            android:background="@drawable/main_linear_bg">
+
+            <TextView
+                android:id="@+id/tvtopavatar2"
+                android:layout_width="36dp"
+                android:layout_height="match_parent"
+                android:gravity="center_vertical"
+                android:layout_marginStart="17dp"
+                android:layout_marginTop="9dp"
+                android:text="👨🏻‍🔬"
+                android:fontFamily="@font/fredoka_medium"
+                android:textSize="36sp"/>
+
+            <TextView
+                android:id="@+id/tvtopname2"
+                android:layout_marginStart="24dp"
+                android:layout_width="173dp"
+                android:layout_height="match_parent"
+                android:gravity="center_vertical"
+                android:text="Dmitri Ivanovich Mendeleev"
+                android:fontFamily="@font/fredoka_medium"
+                android:textSize="17sp"/>
+
+            <TextView
+                android:id="@+id/tvtoppoints2"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:gravity="center_vertical"
+                android:layout_marginStart="20dp"
+                android:text="10 points"
+                android:fontFamily="@font/fredoka_medium"
+                android:textSize="17sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:layout_marginTop="10dp"
+            android:orientation="horizontal"
+            android:background="@drawable/main_linear_bg">
+
+            <TextView
+                android:id="@+id/tvtopavatar3"
+                android:layout_width="36dp"
+                android:layout_height="match_parent"
+                android:gravity="center_vertical"
+                android:layout_marginStart="17dp"
+                android:layout_marginTop="9dp"
+                android:text="👨🏻‍🎨"
+                android:fontFamily="@font/fredoka_medium"
+                android:textSize="36sp"/>
+
+            <TextView
+                android:id="@+id/tvtopname3"
+                android:layout_marginStart="24dp"
+                android:layout_width="173dp"
+                android:layout_height="match_parent"
+                android:gravity="center_vertical"
+                android:text="Vlad Tepes"
+                android:fontFamily="@font/fredoka_medium"
+                android:textSize="17sp"/>
+
+            <TextView
+                android:id="@+id/tvtoppoints3"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:gravity="center_vertical"
+                android:layout_marginStart="20dp"
+                android:text="8 points"
+                android:fontFamily="@font/fredoka_medium"
+                android:textSize="17sp" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvaviable"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="11dp"
+            android:text="Aviable excersises"
+            android:fontFamily="@font/fredoka_medium"
+            android:textSize="20sp"
+            />
+
+        <TableLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_marginTop="9dp">
+
+                <TableRow
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content">
+
+                    <androidx.cardview.widget.CardView
+                        android:id="@+id/emoji_card_button1"
+                        android:layout_width="171dp"
+                        android:layout_height="120dp"
+                        app:cardCornerRadius="12dp"
+                        app:cardElevation="4dp"
+                        app:cardPreventCornerOverlap="true"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="parent">
+
+                        <LinearLayout
+                            android:id="@+id/bear"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:orientation="vertical"
+                            android:gravity="center"
+                            android:background="#5B7BFE"
+                            android:clickable="true"
+                            android:focusable="true">
+
+                            <TextView
+                                android:id="@+id/emoji_view1"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="🐻‍❄️"
+                                android:textSize="70sp"
+                                android:includeFontPadding="false"/>
+
+                            <TextView
+                                android:id="@+id/label_view1"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Guess the animal"
+                                android:textSize="16sp"
+                                android:fontFamily="@font/fredoka"
+                                android:textColor="@color/white"
+                                android:paddingBottom="10dp"
+                                android:gravity="center"
+                                android:maxLines="2"/>
+
+                        </LinearLayout>
+
+                    </androidx.cardview.widget.CardView>
+
+                    <androidx.cardview.widget.CardView
+                        android:id="@+id/emoji_card_button2"
+                        android:layout_width="171dp"
+                        android:layout_height="120dp"
+                        android:layout_marginStart="21dp"
+                        app:cardCornerRadius="12dp"
+                        app:cardElevation="4dp"
+                        app:cardPreventCornerOverlap="true"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="parent">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:orientation="vertical"
+                            android:gravity="center"
+                            android:background="#D6185D"
+                            android:clickable="true"
+                            android:focusable="true">
+
+                            <TextView
+                                android:id="@+id/emoji_view2"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="✏️️"
+                                android:textSize="70sp"
+                                android:includeFontPadding="false"/>
+
+                            <TextView
+                                android:id="@+id/label_view2"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Word practice"
+                                android:textSize="16sp"
+                                android:fontFamily="@font/fredoka"
+                                android:textColor="@color/white"
+                                android:paddingBottom="10dp"
+                                android:gravity="center"
+                                android:maxLines="2"/>
+
+                        </LinearLayout>
+
+                    </androidx.cardview.widget.CardView>
+                </TableRow>
+
+                <TableRow
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginTop="17dp">
+                    <androidx.cardview.widget.CardView
+                        android:id="@+id/emoji_card_button3"
+                        android:layout_width="171dp"
+                        android:layout_height="120dp"
+                        app:cardCornerRadius="12dp"
+                        app:cardElevation="4dp"
+                        app:cardPreventCornerOverlap="true"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="parent">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:orientation="vertical"
+                            android:gravity="center"
+                            android:background="#F76400"
+                            android:clickable="true"
+                            android:focusable="true">
+
+                            <TextView
+                                android:id="@+id/emoji_view3"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="🔊️"
+                                android:textSize="70sp"
+                                android:includeFontPadding="false"/>
+
+                            <TextView
+                                android:id="@+id/label_view3"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Audition"
+                                android:textSize="16sp"
+                                android:fontFamily="@font/fredoka"
+                                android:textColor="@color/white"
+                                android:paddingBottom="10dp"
+                                android:gravity="center"
+                                android:maxLines="2"/>
+
+                        </LinearLayout>
+
+                    </androidx.cardview.widget.CardView>
+
+                    <androidx.cardview.widget.CardView
+                        android:id="@+id/emoji_card_button4"
+                        android:layout_width="171dp"
+                        android:layout_height="120dp"
+                        android:layout_marginStart="21dp"
+                        app:cardCornerRadius="12dp"
+                        app:cardElevation="4dp"
+                        app:cardPreventCornerOverlap="true"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="parent">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:orientation="vertical"
+                            android:gravity="center"
+                            android:background="#5BA890"
+                            android:clickable="true"
+                            android:focusable="true">
+
+                            <TextView
+                                android:id="@+id/emoji_view4"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="🎮️"
+                                android:textSize="70sp"
+                                android:includeFontPadding="false"/>
+
+                            <TextView
+                                android:id="@+id/label_view4"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Game"
+                                android:textSize="16sp"
+                                android:fontFamily="@font/fredoka"
+                                android:textColor="@color/white"
+                                android:paddingBottom="10dp"
+                                android:gravity="center"
+                                android:maxLines="2"/>
+
+                        </LinearLayout>
+
+                    </androidx.cardview.widget.CardView>
+                </TableRow>
+            </TableLayout>
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
